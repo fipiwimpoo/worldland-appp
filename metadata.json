@@ -1,0 +1,6 @@
+{
+  "name": "Sistema de Ecología Dinámica y Bestiario Regional",
+  "description": "Atlas, Bestiario Regional y Sistema de Ecología Dinámica con Viajes Narrados para Durotar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
